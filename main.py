@@ -1,3 +1,4 @@
 #code vao day
 def tinhthue(thunhap):
-    return thunhap * 0.1
+    tinhthue = thunhap - 4000000
+    return max(0, tinhthue * 0.1)
